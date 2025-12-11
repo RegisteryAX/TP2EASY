@@ -1,2 +1,6 @@
-﻿  main.cpp
+﻿  chambre.cpp
+  client.cpp
+  hotel.cpp
+  main.cpp
+  Generating Code...
   TP2EASY.vcxproj -> C:\Users\amriw\OneDrive\Desktop\TPPOO\TP2EASY\x64\Debug\TP2EASY.exe
